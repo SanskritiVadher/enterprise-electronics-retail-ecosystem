@@ -1,0 +1,6 @@
+{
+  "name": "Enterprise Electronics Retail Ecosystem",
+  "description": "Premium electronics commerce ecosystem with advanced administrative controls, analytics, warehouse management, CRM, and real-time operational feeds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
